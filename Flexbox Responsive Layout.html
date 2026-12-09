@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        /* Flexbox Container */
+        .container {
+            display: flex;
+            justify-content: center; /* Horizontal alignment */
+            flex-wrap: wrap;         /* Allows wrapping on small screens */
+            gap: 20px;               /* Spacing between cards */
+            padding: 20px;
+            background-color: #e9ecef;
+        }
+        
+        .card {
+            flex: 1;                 /* Grow to fill space */
+            min-width: 250px;        /* Base width */
+            max-width: 300px;
+            background-color: white;
+            border: 1px solid #ccc;
+            border-top: 4px solid #28a745;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* Responsive: Stack vertically on screens smaller than 768px */
+        @media (max-width: 768px) {
+            .container { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h3>John Smith</h3>
+            <p><strong>ID:</strong> EMP-1001</p>
+            <p><strong>Dept:</strong> HR</p>
+        </div>
+        <div class="card">
+            <h3>Jane Doe</h3>
+            <p><strong>ID:</strong> EMP-1024</p>
+            <p><strong>Dept:</strong> IT</p>
+        </div>
+        <div class="card">
+            <h3>Mike Johnson</h3>
+            <p><strong>ID:</strong> EMP-1055</p>
+            <p><strong>Dept:</strong> Sales</p>
+        </div>
+    </div>
+</body>
+</html>
